@@ -1,0 +1,44 @@
+
+Save New Duplicate & Edit Just Text Twitter
+Voter                                     Submitted                                 Candidates
+Voter 1                                   22/08/2025 01:21:55                       SKP, POLARIS, LPS, GREEN
+Voter 2                                   21/08/2025 18:33:06                       SKP, POLARIS
+Voter 3                                   21/08/2025 14:54:54                       SKP, POLARIS
+Voter 4                                   21/08/2025 02:20:03                       POLARIS, LPS, GREEN, SKP
+Voter 5                                   21/08/2025 02:13:10                       POLARIS, SKP
+Voter 6                                   20/08/2025 21:53:22                       POLARIS, LPS
+Voter 7                                   20/08/2025 07:54:50                       GREEN, LPS
+Voter 8                                   20/08/2025 02:30:04                       POLARIS, SKP, GREEN, LPS
+Voter 9                                   20/08/2025 00:54:50                       SKP, POLARIS
+Voter 10                                  20/08/2025 00:50:45                       POLARIS, LPS
+Voter 11                                  19/08/2025 21:51:57                       POLARIS, SKP, GREEN, LPS
+Voter 12                                  19/08/2025 21:14:19                       POLARIS, LPS
+Voter 13                                  19/08/2025 20:02:01                       POLARIS, SKP, LPS, GREEN
+Voter 14                                  19/08/2025 17:28:08                       LPS, GREEN
+Voter 15                                  19/08/2025 16:29:04                       LPS, GREEN
+Voter 16                                  19/08/2025 15:43:16                       LPS, GREEN
+Voter 17                                  19/08/2025 14:30:30                       LPS, GREEN, POLARIS, SKP
+Voter 18                                  19/08/2025 14:29:04                       LPS, GREEN
+Voter 19                                  19/08/2025 14:08:22                       LPS, GREEN, POLARIS, SKP
+Voter 20                                  19/08/2025 13:51:58                       LPS, GREEN
+Voter 21                                  19/08/2025 12:17:18                       POLARIS, GREEN
+Voter 22                                  19/08/2025 12:10:48                       GREEN, LPS
+Voter 23                                  19/08/2025 11:36:40                       LPS, GREEN, POLARIS, SKP
+Voter 24                                  19/08/2025 09:11:07                       LPS, GREEN
+Voter 25                                  19/08/2025 08:57:42                       LPS, GREEN
+Voter 26                                  19/08/2025 08:13:57                       GREEN, LPS
+Voter 27                                  19/08/2025 06:04:13                       POLARIS, SKP
+Voter 28                                  19/08/2025 05:34:23                       POLARIS, SKP, LPS, GREEN
+
+Status changes                                Time
+Created                                       19/08/2025 04:54:07
+Duration to: 3d                               19/08/2025 04:54:19
+Closed                                        19/08/2025 04:54:22
+Min votes to: 2                               19/08/2025 04:54:31
+Added candidate: POLARIS                      19/08/2025 04:54:52
+Added candidate: LPS                          19/08/2025 04:54:56
+Added candidate: SKP                          19/08/2025 04:55:00
+Added candidate: GREEN                        19/08/2025 04:55:04
+Playtime to: 4h                               19/08/2025 04:55:36
+Opened                                        19/08/2025 05:32:49
+Exported                                      22/08/2025 06:21:45

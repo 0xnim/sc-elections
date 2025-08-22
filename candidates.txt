@@ -1,0 +1,57 @@
+Voter                                     Submitted                                 Candidates
+Voter 1                                   22/08/2025 01:23:09                       Twiscet(SKP), Thritystone(POLARIS), PrestigeIX(POLARIS), WackJap(POLARIS), Bloodyrebals(POLARIS), BubbaNak(POLARIS), GoldBlooded(POLARIS), Talion77(GREEN), ItsStormcraft(GREEN), Capt11543(LPS), Tortenwashere(LPS), MrRoyaltys(LPS), JamesTheSlay(LPS), GraprielJuice(LPS), ConsequencesInc(LPS)
+Voter 2                                   21/08/2025 18:32:57                       Twiscet(SKP), Thritystone(POLARIS), PrestigeIX(POLARIS), WackJap(POLARIS), Bloodyrebals(POLARIS), BubbaNak(POLARIS), GoldBlooded(POLARIS)
+Voter 3                                   21/08/2025 14:54:44                       Twiscet(SKP), Thritystone(POLARIS), Bloodyrebals(POLARIS), PrestigeIX(POLARIS), WackJap(POLARIS)
+Voter 4                                   21/08/2025 02:19:35                       WackJap(POLARIS), GoldBlooded(POLARIS), Thritystone(POLARIS), PrestigeIX(POLARIS), BubbaNak(POLARIS), Bloodyrebals(POLARIS), Capt11543(LPS), GraprielJuice(LPS), JamesTheSlay(LPS), MrRoyaltys(LPS), Tortenwashere(LPS), ConsequencesInc(LPS), Twiscet(SKP), Talion77(GREEN), ItsStormcraft(GREEN)
+Voter 5                                   21/08/2025 02:12:43                       PrestigeIX(POLARIS), GoldBlooded(POLARIS), WackJap(POLARIS), Thritystone(POLARIS), BubbaNak(POLARIS), Bloodyrebals(POLARIS)
+Voter 6                                   20/08/2025 21:52:52                       GoldBlooded(POLARIS), BubbaNak(POLARIS), Bloodyrebals(POLARIS), PrestigeIX(POLARIS), WackJap(POLARIS), Tortenwashere(LPS), GraprielJuice(LPS)
+Voter 7                                   20/08/2025 07:54:16                       ItsStormcraft(GREEN), Talion77(GREEN), Capt11543(LPS), MrRoyaltys(LPS), JamesTheSlay(LPS), GraprielJuice(LPS), Tortenwashere(LPS), ConsequencesInc(LPS)
+Voter 8                                   20/08/2025 02:28:52                       BubbaNak(POLARIS), Bloodyrebals(POLARIS), WackJap(POLARIS), Capt11543(LPS), ConsequencesInc(LPS), Thritystone(POLARIS)
+Voter 9                                   20/08/2025 00:54:37                       MrRoyaltys(LPS), Twiscet(SKP), GoldBlooded(POLARIS), BubbaNak(POLARIS), Capt11543(LPS)
+Voter 10                                  20/08/2025 00:48:45                       GoldBlooded(POLARIS), Thritystone(POLARIS), BubbaNak(POLARIS), Bloodyrebals(POLARIS), PrestigeIX(POLARIS), WackJap(POLARIS)
+Voter 11                                  19/08/2025 21:51:40                       GoldBlooded(POLARIS), WackJap(POLARIS), Bloodyrebals(POLARIS), Thritystone(POLARIS), PrestigeIX(POLARIS)
+Voter 12                                  19/08/2025 21:13:27                       GoldBlooded(POLARIS), Thritystone(POLARIS), BubbaNak(POLARIS), Bloodyrebals(POLARIS), WackJap(POLARIS), PrestigeIX(POLARIS), GraprielJuice(LPS), Capt11543(LPS), Tortenwashere(LPS), MrRoyaltys(LPS), ConsequencesInc(LPS), ItsStormcraft(GREEN), Talion77(GREEN), JamesTheSlay(LPS), Twiscet(SKP)
+Voter 13                                  19/08/2025 20:01:38                       Bloodyrebals(POLARIS), WackJap(POLARIS), GoldBlooded(POLARIS), PrestigeIX(POLARIS), BubbaNak(POLARIS), Thritystone(POLARIS), Twiscet(SKP), Capt11543(LPS), MrRoyaltys(LPS), Tortenwashere(LPS), Talion77(GREEN), ItsStormcraft(GREEN), GraprielJuice(LPS), JamesTheSlay(LPS), ConsequencesInc(LPS)
+Voter 14                                  19/08/2025 17:27:55                       GraprielJuice(LPS), Capt11543(LPS), ConsequencesInc(LPS), Talion77(GREEN), Tortenwashere(LPS), JamesTheSlay(LPS)
+Voter 15                                  19/08/2025 16:28:53                       ConsequencesInc(LPS), Capt11543(LPS), Tortenwashere(LPS), MrRoyaltys(LPS), BubbaNak(POLARIS)
+Voter 16                                  19/08/2025 15:43:08                       GraprielJuice(LPS), JamesTheSlay(LPS), ConsequencesInc(LPS), MrRoyaltys(LPS), Capt11543(LPS)
+Voter 17                                  19/08/2025 14:30:06                       MrRoyaltys(LPS), Tortenwashere(LPS), Capt11543(LPS), GraprielJuice(LPS), JamesTheSlay(LPS), WackJap(POLARIS), Bloodyrebals(POLARIS), GoldBlooded(POLARIS), Talion77(GREEN), ConsequencesInc(LPS), Thritystone(POLARIS)
+Voter 18                                  19/08/2025 14:28:51                       Capt11543(LPS), ItsStormcraft(GREEN), ConsequencesInc(LPS), GraprielJuice(LPS), MrRoyaltys(LPS), JamesTheSlay(LPS), Talion77(GREEN), Tortenwashere(LPS)
+Voter 19                                  19/08/2025 14:08:06                       Tortenwashere(LPS), Capt11543(LPS), MrRoyaltys(LPS), ConsequencesInc(LPS), GraprielJuice(LPS), JamesTheSlay(LPS), GoldBlooded(POLARIS), Talion77(GREEN), BubbaNak(POLARIS), ItsStormcraft(GREEN), Thritystone(POLARIS)
+Voter 20                                  19/08/2025 13:51:24                       Capt11543(LPS), MrRoyaltys(LPS), ItsStormcraft(GREEN), GoldBlooded(POLARIS), Talion77(GREEN)
+Voter 21                                  19/08/2025 12:16:56                       GoldBlooded(POLARIS), BubbaNak(POLARIS), WackJap(POLARIS), Bloodyrebals(POLARIS), PrestigeIX(POLARIS)
+Voter 22                                  19/08/2025 12:10:35                       Talion77(GREEN), ItsStormcraft(GREEN), GraprielJuice(LPS), JamesTheSlay(LPS), Capt11543(LPS), Tortenwashere(LPS), ConsequencesInc(LPS), MrRoyaltys(LPS)
+Voter 23                                  19/08/2025 11:36:29                       JamesTheSlay(LPS), Capt11543(LPS), GraprielJuice(LPS), ConsequencesInc(LPS), MrRoyaltys(LPS), Tortenwashere(LPS), Talion77(GREEN), ItsStormcraft(GREEN), Thritystone(POLARIS), Bloodyrebals(POLARIS), WackJap(POLARIS), PrestigeIX(POLARIS), Twiscet(SKP), GoldBlooded(POLARIS), BubbaNak(POLARIS)
+Voter 24                                  19/08/2025 09:10:38                       MrRoyaltys(LPS), Capt11543(LPS), ConsequencesInc(LPS), GraprielJuice(LPS), Tortenwashere(LPS), JamesTheSlay(LPS), ItsStormcraft(GREEN), Talion77(GREEN)
+Voter 25                                  19/08/2025 08:57:17                       ConsequencesInc(LPS), BubbaNak(POLARIS), JamesTheSlay(LPS), GraprielJuice(LPS), Tortenwashere(LPS)
+Voter 26                                  19/08/2025 08:13:45                       ItsStormcraft(GREEN), Capt11543(LPS), Talion77(GREEN), ConsequencesInc(LPS), BubbaNak(POLARIS), Tortenwashere(LPS), GraprielJuice(LPS)
+Voter 27                                  19/08/2025 06:03:57                       PrestigeIX(POLARIS), BubbaNak(POLARIS), Bloodyrebals(POLARIS), WackJap(POLARIS), GoldBlooded(POLARIS), Thritystone(POLARIS)
+Voter 28                                  19/08/2025 05:34:03                       Thritystone(POLARIS), GoldBlooded(POLARIS), BubbaNak(POLARIS), WackJap(POLARIS), PrestigeIX(POLARIS), Bloodyrebals(POLARIS), Twiscet(SKP)
+
+Status changes                                Time
+Created                                       19/08/2025 04:43:21
+Duration to: 3d                               19/08/2025 04:43:57
+System to: Block                              19/08/2025 04:44:05
+System to: Preferential                       19/08/2025 04:44:07
+Min votes to: 5                               19/08/2025 04:44:16
+Added candidate: JamesTheSlay(LPS)                19/08/2025 04:46:24
+Added candidate: GraprielJuice(LPS)                19/08/2025 04:46:46
+Added candidate: ItsStormcraft(GREEN)                19/08/2025 04:47:11
+Added candidate: Talion77(GREEN)                19/08/2025 04:47:44
+Added candidate: ConsequencesInc(LPS)                19/08/2025 04:47:57
+Added candidate: MrRoyaltys(LPS)                19/08/2025 04:48:18
+Added candidate: GoldBlooded(POLARIS)                19/08/2025 04:48:34
+Added candidate: Thritystone(POLARIS)                19/08/2025 04:49:01
+Added candidate: ComplexKing(SKP)                19/08/2025 04:49:47
+Added candidate: Twiscet(SKP)                 19/08/2025 04:50:03
+Added candidate: PrestigeIX(POLARIS)                19/08/2025 04:51:15
+Added candidate: WackJap(POLARIS)                19/08/2025 04:51:27
+Playtime to: 4h                               19/08/2025 04:51:45
+Closed                                        19/08/2025 04:53:43
+Added candidate: Bloodyrebals(POLARIS)                19/08/2025 05:25:38
+Added candidate: BubbaNak(POLARIS)                19/08/2025 05:26:30
+Added candidate: Capt11543(LPS)                19/08/2025 05:27:06
+Added candidate: Tortenwashere(LPS)                19/08/2025 05:28:07
+Removed candidate: ComplexKing(SKP)                19/08/2025 05:30:23
+Opened                                        19/08/2025 05:32:45
+Exported                                      22/08/2025 06:22:04
